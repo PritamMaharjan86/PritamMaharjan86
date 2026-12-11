@@ -1,49 +1,9 @@
-# PRITAM MAHARJAN
 
-`developer • builder • lifelong learner`
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=pritammaharjan86&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=pritammaharjan86&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=pritammaharjan86&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-> I turn curiosity into code and ideas into working products.
-
-```bash
-$ whoami
-Pritam Maharjan
-
-$ currently
-Building Smart Tokari
-
-$ learning
-JavaScript · React · Node.js
-
-$ interested_in
-Web Development · Open Source · Problem Solving
-
-$ philosophy
-Build → Break → Learn → Repeat
-```
-
-### / 01 — things I've built
-
-| PROJECT      | DESCRIPTION                     | LINK                                 |
-| :----------- | :------------------------------ | :----------------------------------- |
-| Smart Tokari | Business & inventory management | [↗](https://smarttokari.vercel.app/) |
-| Todo Tracker | Simple task management          | [↗](https://todotracks.vercel.app/)  |
-
-### / 02 — my toolbox
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,mysql,tailwind,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,mysql,tailwind,git,github,vscode\&theme=dark)" alt="My tech stack"/> \</p>
-
-### / 03 — GitHub footprint
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=PritamMaharjan86&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=PritamMaharjan86\&show_icons=true\&hide_border=true\&theme=transparent)" height="155" alt="GitHub stats"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PritamMaharjan86&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=PritamMaharjan86\&layout=compact\&hide_border=true\&theme=transparent)" height="155" alt="Most used languages"/>
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<samp>
-&#x20;   Not here to know everything.\<br/>
-&#x20;   Here to build something worth knowing.
-&#x20; \</samp>
-\</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
