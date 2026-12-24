@@ -1,9 +1,6 @@
 # Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" alt="Waving hand" /> I'm Pritam Maharjan
 
 **Full-Stack Developer in progress** · 🌍 Based in Kathmandu, Nepal
-
-[![GitHub Followers](https://img.shields.io/github/followers/pritammaharjan86?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917)](https://github.com/pritammaharjan86)
-
 ---
 
 ## Tech Stack
